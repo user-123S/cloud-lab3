@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+
+.env
+*.tfvars
+!*.tfvars.example
+
+build/
+
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+.terraform.tfstate.lock.info
